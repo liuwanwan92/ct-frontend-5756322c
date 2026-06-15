@@ -1,0 +1,37 @@
+{
+  "form-heading": "Add new vault",
+  "edit-form-heading": "Edit vault",
+  "all": "All vaults",
+  "vaults": "Vaults",
+  "name": "Name",
+  "currency": "Currency",
+  "amount": "Amount",
+  "blockedAmount": "Blocked Amount",
+  "reachedАmount": "Reached Amount",
+  "createdAt": "Created at",
+  "updatedAt": "Updated at",
+  "campaignId": "Campaign ID",
+  "deleteTitle": "Are you sure?",
+  "deleteContent": "This action will delete this item permanently!",
+  "actions": "Actions",
+  "alerts": {
+    "create": "Vault has been created successfully!",
+    "edit": "Vault has been edited successfully!",
+    "delete": "Vault has been deleted successfully!",
+    "error": "An error has occured! Please try again later."
+  },
+  "cta": {
+    "add": "Add",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "details": "Details",
+    "submit": "Submit"
+  },
+  "fields": {
+    "vaultId": "Vault",
+    "sourceVaultId": "Source Vault",
+    "targetVaultId": "Target Vault"
+  }
+}

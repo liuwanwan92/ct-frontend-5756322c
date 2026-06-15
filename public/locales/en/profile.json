@@ -1,0 +1,146 @@
+{
+  "header": "Personal profile",
+  "corporate-header": "Corporate Profile",
+  "campaigns": "Supported campaigns",
+  "notAuthenticated": "User is not authenticated.",
+  "redirectToLogin": "The user session has expired. Redirecting to Login page.",
+  "personalInfo": {
+    "index": "Personal information",
+    "login": "Login information:",
+    "email": "Email:",
+    "edit": "Edit",
+    "password": "Password:",
+    "personal": "Personal information:",
+    "name": "Name:",
+    "birthday": "Birthdate:",
+    "noBirthday": "not available",
+    "delete": "delete account/ profile"
+  },
+  "corporateInfo": {
+    "index": "Corporate information",
+    "name": "Corporate name",
+    "number": "BULSTAT/EIK"
+  },
+  "donations": {
+    "index": "Donations",
+    "donor": "Donor",
+    "helpThanks": "Thank you for your help!",
+    "donateNow": "Donate now",
+    "totalDonations": "All donations",
+    "recurringDonations": "Monthly donations",
+    "cardDonations": "Donations with card",
+    "bankDonations": "Donations by bank",
+    "onlineDonations": "Online donations",
+    "noDonations": "No donations have been made.",
+    "historyDonations": "Donations history",
+    "monthly": "Monthly",
+    "oneTime": "One time",
+    "fromDate": "From",
+    "toDate": "To",
+    "date": "Date",
+    "type": "Type",
+    "cause": "Cause",
+    "amount": "Amount",
+    "cancelDonation": "Cancel donation",
+    "cancel": "Cancel",
+    "certificate": "Certificate",
+    "download": "Download",
+    "bank": "Bank",
+    "card": "Card",
+    "lv": "lv",
+    "status": {
+      "header": "Status",
+      "initial": "Initial",
+      "waiting": "Waiting",
+      "succeeded": "Succeeded",
+      "refund": "Refunded",
+      "cancelled": "Cancelled",
+      "guaranteed": "Guaranteed",
+      "declined": "Declined"
+    }
+  },
+  "certificates-history": {
+    "index": "Certificate history",
+    "title": "Online donations"
+  },
+  "myCampaigns": {
+    "index": "My campaigns",
+    "history": "Manage my campaigns",
+    "noCampaigns": "You are not in organizer, coordinator or beneficiery role in any campaign",
+    "donatedTo": "Campaigns I donated to"
+  },
+  "myNotifications": {
+    "index": "My notifications",
+    "status-title": "Notification subscription status",
+    "status-msg": "Your subscription status is",
+    "modal": {
+      "title-subscribe": "Subscribe for receiving notifications from Podkrepi.bg",
+      "title-unsubscribe": "Unsubscribe for receiving notifications from Podkrepi.bg",
+      "campaign-title-unsubscribe": "Unsubscribe from receiving notifications from this campaign",
+      "cta": "Confirm",
+      "subscribe-msg": "You've successfully subscribed for receiving notifications.",
+      "unsubscribe-msg": "You've successfully unsubscribed for receiving notifications.",
+      "campaign-unsubscribe-msg": "You've successfully unsubscribed from receiving notifications regarding this campaign."
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Deactivated"
+    },
+    "cta": {
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    },
+    "campaign": {
+      "index": "Campaign notifications",
+      "noSubscriptions": "You are currently not signed up to receive notifications for a specific campaign.",
+      "cta": "Unsubscribe"
+    }
+  },
+  "donationsContract": "Donation contract",
+  "certificates": "Certificates",
+  "birthdateModal": {
+    "ageInvalid": "You have to be over 18 years old to register.",
+    "newDate": "Change birthdate",
+    "question": "When is your birthdate?"
+  },
+  "emailModal": {
+    "newEmail": "Change email"
+  },
+  "nameModal": {
+    "newName": "Change name",
+    "firstName": "First name",
+    "lastName": "Last name"
+  },
+  "passwordModal": {
+    "newPassword": "Change password"
+  },
+  "disableModal": {
+    "index": "Delete account",
+    "thankYouSubtitle": "Thank you for being a part of Podkrepi.bg!",
+    "beforeDisableMsg": "Before you leave...",
+    "deactivateEmails": "If you do not want to receive this mailer, unsubscribe ",
+    "link": "here",
+    "writeUs": "We would love to hear from you if you have any suggestions on how to improve this platform, please share your suggestions or problems you encountered ",
+    "irreversibleAction": "Deleting your account is permanent.\n You will not be able to restore it later.",
+    "saveAccount": "Save my account",
+    "disableAccount": "Delete my account",
+    "disabled": "Your account has been deleted."
+  },
+  "affiliate": {
+    "summary": "By joining the partner program of Podkrepi.bg, you get access to our Corporate Donations service, through which your employees or customers can donate with donations \"guaranteed\" by your company.",
+    "index": "Affiliate program",
+    "join": "Join the program",
+    "data-summary": "Affiliate program summary",
+    "guaranteedDonationsList": "List of guaranteed donations",
+    "code": "Code",
+    "status": {
+      "index": "Status",
+      "active": "Active",
+      "pending": "Pending",
+      "cancelled": "Cancelled",
+      "rejected": "Rejected"
+    },
+    "guaranteedDonations": "Guaranteed donations(total)",
+    "guaranteedAmount": "Guaranteed amount(total)"
+  }
+}

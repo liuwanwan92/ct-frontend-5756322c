@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+  labels:
+    app: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: frontend
+  template:
+    spec:
+      containers:
+        - name: frontend
+          resources:
+            limits:
+              memory: 350Mi
+              cpu: 400m
+          env:
+            - name: FEATURE_CAMPAIGN
+              value: 'true'
+            - name: FEATURE_DUAL_CURRENCY
+              value: 'true'
+            - name: STRIPE_PUBLISHABLE_KEY
+              value: pk_test_51IRdsUKApGjVGa9tYn5oVQwt3rybeIwNHAyWR8nAYd6JaKyTyB4X0g3EgzIEGfqwMYo3ZSlt9gBExTFnVomFTNEO008bjoNXSx

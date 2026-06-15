@@ -1,0 +1,37 @@
+{
+  "title": "Podkrepi.bg - a transparent online donation platform",
+  "metaDescription": "Podkrepi.bg is a transparent online donation platform created by a team of volunteers from the Podkrepi BG organization.",
+  "team-section": {
+    "heading": "Who is behind Podkrepi.bg?",
+    "content": "Podkrepi.bg is a community of specialists in the field of programming, law, marketing, design, medicine, finance, social entrepreneurship and others. We are united by the goal of creating a sustainable and transparent donation platform that supports causes and people in need, while promoting and restoring trust in donations in Bulgaria.",
+    "meet-our-team": "Meet our team",
+    "team-image-alt-text": "Team image"
+  },
+  "subscription-section": {
+    "heading": "You want to know about our future achievements?",
+    "content": "Subscribe for our newsletter we will infrom you about the most important from the life of Podkrepi.bg. Every month you will receive email from us in which we will share with you the most important things about the campaigns that we have and their organizers and beneficiaries. You will receive news for our partners, volunteers and donors in your email box. If this sounds good for you, subscribe as you fill in your email here:"
+  },
+  "campaign": {
+    "see-all": "See all",
+    "see-more": "See more"
+  },
+  "how-we-work": {
+    "heading": "How does Podkrepi.bg work?",
+    "text": "We have built a process of creating campaigns that ensures maximum security for donor funds and at the same time - attention and support to the needs of beneficiaries."
+  },
+  "platform-statistics": {
+    "heading": "What we achieved so far?",
+    "text": "We thoroughly examine each campaign before it becomes active on our platform, paying out every last euro of the funds collected without withholding a penny for our efforts. We believed that, by doing so, we earn your trust and make donations in Bulgaria a transperant initiative.",
+    "donate-to-those-in-need": "Help those in need",
+    "campaigns": "campaings",
+    "donations": "donations",
+    "donated-users": "donors",
+    "donated-euros": "donated euros"
+  },
+  "media-heading": "Media",
+  "join-podkrepi-bg-section": {
+    "heading": "Join Podkrepi.bg",
+    "become-volunteer": "Become a volunteer"
+  },
+  "partners-heading": "Partners"
+}

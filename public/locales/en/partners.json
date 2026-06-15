@@ -1,0 +1,25 @@
+{
+  "title": "Podkrepi.bg Partners",
+  "tabs": {
+    "partners": "Partners",
+    "giversAndGuarants": "Donors and Guarantors",
+    "theMediaAboutUs": "The Media about us"
+  },
+  "sections": {
+    "hosting": "Hosting Partner",
+    "video": "Video Partners",
+    "media": "Media Partners",
+    "tech": "Technology Partners",
+    "marketing": "Marketing / PR partners",
+    "UXAndDesign": "UX and design partner",
+    "organizations": "Organizations / Organizers"
+  },
+  "guarants": {
+    "title": "Guarantors",
+    "corporateGivers": "Corporate Donors",
+    "megaGivers": "Mega Donors",
+    "megaGiversSubtitle": "People donated amounts over 5000 EUR",
+    "superGivers": "Super Donors",
+    "superGiversSubtitle": "People donated amounts over 500 EUR"
+  }
+}

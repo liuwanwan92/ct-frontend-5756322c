@@ -1,0 +1,55 @@
+{
+  "personSelect": "Изберете потребител",
+  "selectDialog": {
+    "notSelected": "Не сте избрали потребител",
+    "select": "Избиране",
+    "confirm": "Потвърждавам"
+  },
+  "autocomplete": {
+    "personSearch": "Намерете потребител"
+  },
+  "info": {
+    "tel": "Тел",
+    "contact": "Контакти",
+    "address": "Адрес",
+    "email": "Имейл",
+    "general": "Обща информация",
+    "createdAt": "Създаден в",
+    "company": "Компания",
+    "confirmedEmail": "Потвърден имейл"
+  },
+  "admin": {
+    "headings": {
+      "info": "Потребители",
+      "all": "Всички потребители",
+      "create": "Създаване на потребител",
+      "edit": "Промяна на потребител"
+    },
+    "fields": {
+      "actions": "Действия",
+      "name": "Име",
+      "create-heading": "Създай нов потребител",
+      "first-name": "Име",
+      "last-name": "Фамилия",
+      "email": "Имейл",
+      "phone": "Телефон",
+      "createdAt": "Създаден на",
+      "email-confirmed": "Потвърден имейл",
+      "newsletter": "Известия",
+      "company": "Компания",
+      "address": "Адрес",
+      "organizer": "Организатор",
+      "coordinator": "Координатор",
+      "beneficiary": "Бенефициент",
+      "organizerRelation": "Отношения с организатор",
+      "countryCode": "Държава",
+      "city": "Град",
+      "description": "Описание",
+      "disabled-tooltip": "Ролята не може да бъде премахната, потребителя е {{role}} в {{campaigns}} кампании"
+    },
+    "cta": {
+      "create": "Създай",
+      "edit": "Запиши"
+    }
+  }
+}

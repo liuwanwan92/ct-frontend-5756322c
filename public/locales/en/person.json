@@ -1,0 +1,55 @@
+{
+  "personSelect": "Person Select",
+  "selectDialog": {
+    "notSelected": "You haven't chosen a person",
+    "select": "Select",
+    "confirm": "Confirm"
+  },
+  "autocomplete": {
+    "personSearch": "Find a person"
+  },
+  "info": {
+    "tel": "Тел",
+    "contact": "Contact info",
+    "address": "Address",
+    "email": "Email",
+    "general": "General information",
+    "createdAt": "Created at",
+    "company": "Company",
+    "confirmedEmail": "Confirmed email"
+  },
+  "admin": {
+    "headings": {
+      "info": "Users",
+      "all": "All users",
+      "create": "Create new user",
+      "edit": "Edit user"
+    },
+    "fields": {
+      "actions": "Actions",
+      "name": "Name",
+      "create-heading": "Create a new person",
+      "first-name": "First name",
+      "last-name": "Last name",
+      "email": "Email",
+      "phone": "Phone",
+      "createdAt": "Date of creation",
+      "email-confirmed": "Email confirmed",
+      "newsletter": "Newsletter",
+      "company": "Company",
+      "address": "Address",
+      "organizer": "Organizer",
+      "coordinator": "Coordinator",
+      "beneficiary": "Beneficiary",
+      "organizerRelation": "Organizer relation",
+      "countryCode": "Country code",
+      "city": "City",
+      "description": "Description",
+      "disabled-tooltip": "Cannot remove role because the user is {{role}} in {{campaigns}} campaigns"
+    },
+    "cta": {
+      "create": "Create",
+      "edit": "Save"
+    }
+  }
+}
